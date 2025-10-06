@@ -1,0 +1,18 @@
+{
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        ".eclipse": false,
+        ".settings": false,
+        ".vscode": false,
+        "src": false,
+        "bazel-bin": false,
+        "bazel-java-tutorial": false,
+        "bazel-out": false,
+        "bazel-testlogs": false
+    }
+}
